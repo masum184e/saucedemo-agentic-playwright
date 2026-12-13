@@ -326,6 +326,26 @@ Do not run excessive load tests against public environments without authorizatio
 - Verify fixes through retesting.
 - Perform regression testing for related functionality.
 
+## Git and Version Control
+
+- Use meaningful commit messages.
+- Keep changes focused and reviewable.
+- Do not commit generated reports unless required.
+- Do not commit `node_modules`.
+- Do not commit environment secrets.
+- Do not overwrite unrelated changes.
+- Review modified files before committing.
+
+Suggested commit messages:
+
+```text
+test(auth): add valid login scenarios
+test(cart): cover add and remove operations
+test(checkout): add checkout validation
+test(e2e): implement purchase workflow
+test(performance): add login load test
+```
+
 ## Testing Requirements
 
 - Follow the existing testing framework and project structure.

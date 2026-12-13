@@ -154,3 +154,41 @@ Implement and maintain the following testing approaches where applicable.
 - Cross-Browser Testing
 
 Use appropriate tools and techniques depending on the testing objective.
+
+## Test Case Design Guidelines
+
+Every test case should have a clear objective and expected result.
+
+Use the following test case structure:
+
+| Field           | Description                      |
+| --------------- | -------------------------------- |
+| Test Case ID    | Unique identifier                |
+| Test Scenario   | Feature or behavior being tested |
+| Preconditions   | Required initial conditions      |
+| Test Steps      | Actions performed                |
+| Test Data       | Input values                     |
+| Expected Result | Expected application behavior    |
+| Actual Result   | Observed behavior                |
+| Status          | Pass / Fail / Blocked            |
+
+### Naming Convention
+
+Use descriptive test case IDs:
+
+- TC-AUTH-001: Valid login
+- TC-AUTH-002: Invalid password
+- TC-AUTH-003: Empty login fields
+- TC-INV-001: Inventory page validation
+- TC-CART-001: Add product to cart
+- TC-CHK-001: Successful checkout
+
+### Test Design Principles
+
+- Cover positive and negative scenarios.
+- Include boundary and edge cases.
+- Avoid duplicate test cases.
+- Verify both expected and unexpected behavior.
+- Keep test cases independent where practical.
+- Use meaningful and reproducible test data.
+- Map test cases to their corresponding requirements.

@@ -253,3 +253,23 @@ await expect(page).toHaveURL(
 - Avoid sharing mutable test data between parallel tests.
 - Use appropriate setup and teardown hooks.
 - Clean up test state where applicable.
+
+## SauceDemo Test Data Guidelines
+
+Use the publicly provided SauceDemo test accounts.
+
+Examples:
+
+| Username                | Purpose                           |
+| ----------------------- | --------------------------------- |
+| standard_user           | Normal user workflow              |
+| locked_out_user         | Locked account validation         |
+| problem_user            | UI and functional anomaly testing |
+| performance_glitch_user | Performance-related behavior      |
+| error_user              | Error-related behavior            |
+| visual_user             | Visual behavior testing           |
+
+- Keep credentials in centralized test data.
+- Do not duplicate credentials throughout test files.
+- Do not expose real credentials or secrets.
+- Keep test data separate from test implementation.

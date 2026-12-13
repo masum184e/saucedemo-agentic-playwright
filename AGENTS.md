@@ -274,6 +274,34 @@ Examples:
 - Do not expose real credentials or secrets.
 - Keep test data separate from test implementation.
 
+## Defect Reporting Guidelines
+
+Every identified defect should include:
+
+| Field              | Description                         |
+| ------------------ | ----------------------------------- |
+| Bug ID             | Unique defect identifier            |
+| Title              | Short defect description            |
+| Module             | Affected application module         |
+| Severity           | Critical / High / Medium / Low      |
+| Priority           | High / Medium / Low                 |
+| Environment        | Browser and execution environment   |
+| Preconditions      | Required initial conditions         |
+| Steps to Reproduce | Reproducible steps                  |
+| Expected Result    | Correct behavior                    |
+| Actual Result      | Observed behavior                   |
+| Evidence           | Screenshot, video, or logs          |
+| Status             | Open / In Progress / Fixed / Closed |
+
+### Defect Reporting Rules
+
+- Report actual observed behavior.
+- Include clear reproduction steps.
+- Avoid reporting expected application limitations as defects without supporting requirements.
+- Separate defect severity from business priority.
+- Verify fixes through retesting.
+- Perform regression testing for related functionality.
+
 ## Testing Requirements
 
 - Follow the existing testing framework and project structure.

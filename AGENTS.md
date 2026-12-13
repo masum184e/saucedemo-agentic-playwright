@@ -105,3 +105,52 @@ Use the following tools and technologies:
 | HTML Reporter           | Test execution reports       |
 
 Do not introduce additional testing frameworks without a clear requirement.
+
+## Testing Scope
+
+The testing activities should cover the following application modules:
+
+| Module           | Testing Scope                                 |
+| ---------------- | --------------------------------------------- |
+| Login            | Authentication, validation, error messages    |
+| Inventory        | Product listing, sorting, product information |
+| Product Details  | Product description, price, navigation        |
+| Shopping Cart    | Adding, removing, and validating products     |
+| Checkout         | Customer information and validation           |
+| Order Overview   | Product summary, quantities, prices, totals   |
+| Order Completion | Successful order placement and confirmation   |
+| Navigation       | Menu, logout, and page navigation             |
+
+## Testing Types
+
+Implement and maintain the following testing approaches where applicable.
+
+### Testing Levels
+
+- **Unit Testing:** Validate individual functions or isolated application components when source code is available.
+- **Integration Testing:** Verify interactions between related components and workflows.
+- **System Testing:** Validate complete application functionality from the user's perspective.
+- **Acceptance Testing:** Verify whether application behavior satisfies business requirements and user expectations.
+
+### Testing Types
+
+- **Functional Testing:** Verify application features against functional requirements.
+- **UI Testing:** Validate interface elements, layouts, buttons, forms, and navigation.
+- **Smoke Testing:** Verify critical application functionality after a new build or deployment.
+- **Sanity Testing:** Verify specific functionality after a minor change or bug fix.
+- **Regression Testing:** Ensure existing functionality remains unaffected by changes.
+- **Retesting:** Verify that previously reported defects have been fixed.
+- **Negative Testing:** Validate application behavior with invalid or unexpected inputs.
+- **Boundary Value Testing:** Test input limits and boundary conditions.
+- **Exploratory Testing:** Explore application behavior to identify unexpected defects.
+
+### Non-Functional Testing
+
+- Performance Testing
+- Load Testing
+- Stress Testing
+- Usability Testing
+- Accessibility Testing
+- Cross-Browser Testing
+
+Use appropriate tools and techniques depending on the testing objective.

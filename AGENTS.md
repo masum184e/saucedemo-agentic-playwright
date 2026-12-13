@@ -192,3 +192,64 @@ Use descriptive test case IDs:
 - Keep test cases independent where practical.
 - Use meaningful and reproducible test data.
 - Map test cases to their corresponding requirements.
+
+## Playwright Automation Guidelines
+
+### Test Implementation
+
+- Use Playwright Test for browser automation.
+- Use TypeScript when the existing project supports it.
+- Follow the Arrange, Act, Assert pattern.
+- Keep test cases focused on one primary behavior.
+- Use reusable fixtures and helper functions.
+- Avoid unnecessary code duplication.
+- Use meaningful test descriptions.
+
+### Locators
+
+Prefer locators in the following order:
+
+1. `getByRole()`
+2. `getByLabel()`
+3. `getByPlaceholder()`
+4. `getByText()`
+5. `getByTestId()`
+6. CSS selectors when necessary
+
+Avoid fragile XPath and selectors based on dynamic DOM structure.
+
+### Assertions
+
+- Use Playwright's built-in `expect()` assertions.
+- Verify visible elements and their expected states.
+- Validate navigation and URL changes.
+- Verify relevant application data.
+- Avoid assertions that only confirm an element exists when its actual behavior matters.
+
+Example:
+
+```typescript
+await expect(
+  page.getByText('Products')
+).toBeVisible();
+
+await expect(page).toHaveURL(
+  /inventory.html/
+);
+```
+
+### Waiting Strategies
+
+- Prefer Playwright's automatic waiting.
+- Use web-first assertions.
+- Avoid unnecessary `waitForTimeout()`.
+- Do not use fixed delays to solve synchronization problems.
+- Wait for specific application states when necessary.
+
+### Test Independence
+
+- Each test should establish its own required state.
+- Do not depend on another test's execution order.
+- Avoid sharing mutable test data between parallel tests.
+- Use appropriate setup and teardown hooks.
+- Clean up test state where applicable.

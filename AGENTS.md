@@ -300,3 +300,16 @@ Examples:
 - Do not use production databases for testing.
 - Ensure test data does not contain sensitive user information.
 - Never disable security checks just to make tests pass.
+
+## Restrictions
+
+- Do not modify application source code unless required to fix a verified issue.
+- Do not modify existing test cases without justification.
+- Do not remove or skip failing tests to achieve a passing result.
+- Do not install new testing dependencies without justification.
+- Do not modify existing testing framework configurations unnecessarily.
+- Do not use production data or credentials in tests.
+- Do not modify production database schemas or migrations.
+- Do not overwrite environment configuration files.
+- Do not generate duplicate test cases for existing functionality.
+- Do not claim tests have passed without actually executing them.

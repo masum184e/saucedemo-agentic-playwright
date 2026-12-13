@@ -293,6 +293,30 @@ Every identified defect should include:
 | Evidence           | Screenshot, video, or logs          |
 | Status             | Open / In Progress / Fixed / Closed |
 
+## Performance Testing Guidelines
+
+Use k6 for performance testing where applicable.
+
+Focus on:
+
+- Login response behavior.
+- Inventory page loading.
+- Product listing performance.
+- Cart operations.
+- Checkout workflow performance.
+- Concurrent virtual users.
+- Response time and error rate.
+
+Performance tests should define:
+
+- Virtual users (VUs).
+- Ramp-up duration.
+- Test duration.
+- Thresholds.
+- Expected performance criteria.
+
+Do not run excessive load tests against public environments without authorization. Use controlled test loads.
+
 ### Defect Reporting Rules
 
 - Report actual observed behavior.

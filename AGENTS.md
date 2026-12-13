@@ -89,3 +89,19 @@ Before submitting changes:
 - Review execution logs.
 - Verify that new tests are stable.
 - Confirm that existing tests have not regressed.
+
+## Technology Stack
+
+Use the following tools and technologies:
+
+| Technology              | Purpose                      |
+| ----------------------- | ---------------------------- |
+| Playwright              | Browser automation           |
+| TypeScript | Test implementation          |
+| Node.js                 | Test execution environment   |
+| Playwright Test         | Test runner and assertions   |
+| k6                      | Performance and load testing |
+| Git                     | Version control              |
+| HTML Reporter           | Test execution reports       |
+
+Do not introduce additional testing frameworks without a clear requirement.

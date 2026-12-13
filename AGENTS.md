@@ -273,3 +273,18 @@ Examples:
 - Do not duplicate credentials throughout test files.
 - Do not expose real credentials or secrets.
 - Keep test data separate from test implementation.
+
+## Testing Requirements
+
+- Follow the existing testing framework and project structure.
+- Write unit tests for individual functions and components.
+- Write integration tests for interactions between modules, APIs, and databases.
+- Write end-to-end tests for critical application workflows.
+- Include positive, negative, and edge-case test scenarios.
+- Use appropriate mocks, fixtures, and test data.
+- Run the relevant test suite after making changes.
+- Run the full test suite before completing a task.
+- Verify that existing tests continue to pass.
+- Fix test failures caused by your changes.
+- Do not remove or skip existing tests just to make a test suite pass.
+- Maintain meaningful test coverage.

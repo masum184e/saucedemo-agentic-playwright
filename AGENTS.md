@@ -288,3 +288,15 @@ Examples:
 - Fix test failures caused by your changes.
 - Do not remove or skip existing tests just to make a test suite pass.
 - Maintain meaningful test coverage.
+
+## Security Requirements
+
+- Never use real user credentials or production secrets in tests.
+- Never hardcode API keys, passwords, or access tokens.
+- Use mock credentials and isolated test accounts.
+- Never expose secrets in test reports or logs.
+- Validate authentication and authorization scenarios.
+- Include tests for common security vulnerabilities.
+- Do not use production databases for testing.
+- Ensure test data does not contain sensitive user information.
+- Never disable security checks just to make tests pass.

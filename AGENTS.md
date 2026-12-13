@@ -346,6 +346,37 @@ test(e2e): implement purchase workflow
 test(performance): add login load test
 ```
 
+## Code Quality Guidelines
+
+- Write readable and maintainable automation code.
+- Use consistent naming conventions.
+- Avoid duplicated test logic.
+- Keep test data separate from implementation.
+- Prefer reusable utilities when they provide genuine value.
+- Remove unused imports and variables.
+- Avoid hardcoded waits.
+- Avoid overly complicated test cases.
+- Add comments only when they explain non-obvious behavior.
+- Do not suppress test failures without justification.
+
+## Rules for AI Coding Agents
+
+When working on this project, AI coding agents MUST:
+
+1. Read this `AGENTS.md` before making changes.
+2. Inspect the existing project structure before creating files.
+3. Follow existing conventions and dependencies.
+4. Understand the relevant application workflow before implementing tests.
+5. Avoid modifying application code when the task only requires test implementation.
+6. Write tests that validate actual application behavior.
+7. Never assume that a test passes without executing it.
+8. Investigate the root cause of failed tests instead of blindly changing assertions.
+9. Avoid weakening assertions just to make tests pass.
+10. Preserve existing working tests and configurations.
+11. Avoid unnecessary dependencies and architectural changes.
+12. Report which tests were executed and their actual results.
+13. Clearly identify tests that could not be executed and explain why.
+14. Do not invent test results, defects, or execution evidence.
 ## Testing Requirements
 
 - Follow the existing testing framework and project structure.
@@ -385,3 +416,17 @@ test(performance): add login load test
 - Do not overwrite environment configuration files.
 - Do not generate duplicate test cases for existing functionality.
 - Do not claim tests have passed without actually executing them.
+
+## Definition of Done
+
+A testing task is considered complete when:
+
+- [ ] Test scenarios are clearly defined.
+- [ ] Relevant positive and negative cases are covered.
+- [ ] Automation follows project conventions.
+- [ ] Assertions validate the expected behavior.
+- [ ] Tests have been executed.
+- [ ] Failures have been investigated.
+- [ ] Existing functionality has been checked for regression.
+- [ ] Execution evidence is available where applicable.
+- [ ] Documentation is updated when necessary.

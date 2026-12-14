@@ -1,0 +1,9 @@
+node_modules/
+test-results/
+reports/
+playwright-report/
+blob-report/
+
+# Active environment files contain local configuration and must not be committed
+env/.env.*
+!env/.env.example

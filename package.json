@@ -1,0 +1,18 @@
+{
+  "name": "saucedemo-agentic-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright test automation for the SauceDemo application",
+  "scripts": {
+    "test": "playwright test",
+    "test:auth": "playwright test tests/auth",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report reports/html-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^22.18.0",
+    "dotenv": "^17.2.3"
+  }
+}

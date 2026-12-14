@@ -43,8 +43,8 @@ Before designing test cases, consult the following references:
 
 Use the appropriate templates:
 
-- `templates/test-case-template.md`
-- `templates/test-scenario-template.md`
+- `assets/test-case-template.md`
+- `assets/test-scenario-template.md`
 
 ## Test Design Workflow
 
